@@ -1,0 +1,120 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "The Grass is Always Greener",
+      "author": "Jeffrey Archer",
+      "publishYear": 2010,
+      "availableAmount": 5,
+      "canBeBorrow": true,
+      "type": "Humour and satire"
+    },
+    {
+      "id": 2,
+      "title": "Dracula",
+      "author": "Stoker Bram",
+      "publishYear": 2015,
+      "availableAmount": 15,
+      "canBeBorrow": true,
+      "type": "Horror"
+    },
+    {
+      "id": 3,
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "publishYear": 2000,
+      "availableAmount": 10,
+      "type": "Romance"
+    },
+    {
+      "id": 4,
+      "title": "Murder!",
+      "author": "Arnold Bennet",
+      "publishYear": 2000,
+      "availableAmount": 10,
+      "type": "Crime"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "firstName": "Ann",
+      "lastName": "Smith",
+      "phone": null,
+      "email": "anne123@gmail.com",
+      "password": "anne123",
+      "employee": false
+    },
+    {
+      "id": 2,
+      "firstName": "Katrin",
+      "lastName": "Yo",
+      "phone": null,
+      "email": "katrin123@gmail.com",
+      "password": "katrin123",
+      "employee": false
+    },
+    {
+      "id": 3,
+      "firstName": "George",
+      "lastName": "Weeks",
+      "phone": null,
+      "email": "georgeW@gmail.com",
+      "password": "george123",
+      "employee": true
+    }
+  ],
+  "types": [
+    {
+      "id": 1,
+      "name": "Crime"
+    },
+    {
+      "id": 2,
+      "name": "Horror"
+    },
+    {
+      "id": 3,
+      "name": "Humour and satire"
+    },
+    {
+      "id": 4,
+      "name": "Romance"
+    },
+    {
+      "id": 5,
+      "name": "Fairy tales"
+    }
+  ],
+  "userToBooks": [
+    {
+      "id": 1,
+      "book-id": 1,
+      "title": "The Grass is Always Greener",
+      "author": "Jeffrey Archer",
+      "publishYear": 2010,
+      "availableAmount": 5,
+      "canBeBorrow": true,
+      "type": "Humour and satire"
+    },
+    {
+      "id": 1,
+      "book-id": 2,
+      "title": "Dracula",
+      "author": "Stoker Bram",
+      "publishYear": 2015,
+      "availableAmount": 15,
+      "canBeBorrow": true,
+      "type": "Horror"
+    },
+    {
+      "id": 2,
+      "book-id": 3,
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "publishYear": 2000,
+      "availableAmount": 10,
+      "type": "Romance"
+    }
+  ]
+}
